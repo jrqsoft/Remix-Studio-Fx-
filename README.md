@@ -1,18 +1,17 @@
 # Remix Studio FX
 
-64 canais + Vocal / Back vocal. Samples, synths, MIDI e FX por canal, direto do celular.
+64 channels + Vocal / Back vocal. Samples, synths, MIDI and per-channel FX, straight from your phone.
 
-**
-O software do DJ para os DJs.
-O software do produtor para os produtores.
-**
+**The DJ software for DJs. The producer software for producers.**
 
 by JrQSoft - DJ Juninho Q - JrQMusic
 
-## Privacidade
+[Português](README.pt-BR.md)
 
-A política de privacidade do aplicativo está em [index.html](index.html),
-publicada via GitHub Pages. Resumo: áudios, MIDI e projetos são processados
-localmente no aparelho; a JRQ Soft não coleta dados pessoais nem guarda
-arquivos do usuário. Assinaturas e anúncios usam Google Play Billing e
-Google AdMob, conforme as políticas do Google.
+## Privacy
+
+The app's privacy policy is in [index.html](index.html), published via
+GitHub Pages. In short: audio, MIDI and projects are processed locally on
+your device; JRQ Soft collects no personal data and stores no user files.
+Subscriptions and ads use Google Play Billing and Google AdMob, under
+Google's own policies.
