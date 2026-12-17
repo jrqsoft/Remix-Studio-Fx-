@@ -2,7 +2,10 @@
 
 64 canais + Vocal / Back vocal. Samples, synths, MIDI e FX por canal, direto do celular.
 
-**O software do DJ para os DJs. O software do produtor para os produtores.**
+**
+O software do DJ para os DJs.
+O software do produtor para os produtores.
+**
 
 by JrQSoft - DJ Juninho Q - JrQMusic
 
